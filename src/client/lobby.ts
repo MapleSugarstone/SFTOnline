@@ -3,7 +3,7 @@
 import type { SeatInfo } from '../net/protocol.ts';
 import type { LinkState } from '../net/mesh.ts';
 import { cleanName, NAME_MAX, SEATS } from '../net/protocol.ts';
-import { CONTROLS_NOTE, GAME_TITLE, STORAGE_PREFIX } from '../game/page.ts';
+import { GAME_TITLE, STORAGE_PREFIX } from '../game/page.ts';
 import { browserKeyToName } from '../engine/io.ts';
 import { ACTIONS, DEFAULT_KEYS, DEFAULT_TOUCH_BUTTONS, loadControls, loadTouchButtons, saveControls, saveTouchButtons } from './controls.ts';
 import { listControllers } from './pads.ts';
@@ -238,10 +238,9 @@ export class Lobby {
     opts.append(delayRow);
     this.startBtn = el('button', 'primary', 'Start');
     this.waitNote = el('p', 'lobby-note', 'Waiting for the host to start.');
-    const keysNote = el('p', 'lobby-note', CONTROLS_NOTE);
     const leaveBtn = el('button', '', 'Leave room');
     leaveBtn.addEventListener('click', () => this.h.leave());
-    this.room.append(bar, this.seatList, opts, this.startBtn, this.waitNote, keysNote, leaveBtn);
+    this.room.append(bar, this.seatList, opts, this.startBtn, this.waitNote, leaveBtn);
 
     this.controlsView = el('div', 'lobby-controls');
     this.controlsView.hidden = true;
@@ -284,7 +283,7 @@ export class Lobby {
     this.keysTabBtn = tab('Keys', 'keys');
     this.touchTabBtn = tab('Touch buttons', 'touch');
     this.keysPart = el('div', 'controls-keys');
-    this.keysPart.append(el('p', 'lobby-note', 'Your keys for Player 1 and for your own player online.'), grid);
+    this.keysPart.append(grid);
     const actions = el('div', 'lobby-actions');
     const resetBtn = el('button', '', 'Reset to default');
     const doneBtn = el('button', 'primary', 'Done');
