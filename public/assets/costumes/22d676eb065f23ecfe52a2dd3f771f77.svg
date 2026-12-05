@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="561.0895017272122" height="150.29703651725123" viewBox="-0.49982034593259317 -1.7347199264112614 561.0895017272122 150.29703651725123"><defs><style>@font-face {font-family: "Sans Serif";src: url("cbfont:a1724f07a3ac");}</style></defs>
+  
+  <path id="ID0.7670730468817055" fill="#E5E5E5" stroke="none" d="M 0.0449 2.9833 L 560.045 2.9833 L 560.045 26.9833 L 0.0449 26.9833 L 0.0449 2.9833 Z" stroke-width="1.0894406920559212"/>
+  <path id="ID0.5045682145282626" fill="#C39595" stroke="none" d="M 373.0905 30.0176 L 2.8621 30.0176 L 2.8621 148.0176 L 373.0905 148.0176 L 436.8581 89.1007 L 373.0905 30.0176 Z" stroke-width="0.9777306246679884"/>
+  <path id="ID0.5045682145282626" fill="#AB8383" stroke="none" d="M 368.7803 138.0458 L 3.4147 138.0458 L 2.8621 148.0176 L 373.0905 148.0176 L 436.8581 89.1007 L 368.7803 138.0458 Z" stroke-width="0.9777306246679884"/>
+  <path id="ID0.5045682145282626" fill="#EDB5B5" stroke="none" d="M 368.7803 39.9542 L 3.4147 39.9542 L 2.8621 29.9824 L 373.0904 29.9824 L 436.8581 88.8993 L 368.7803 39.9542 Z" stroke-width="0.9777306920409631"/>
+  <text id="ID0.7480554231442511" fill="#AB8383" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(3.12998,0,0,3.12998,309.26,40.91)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P1</tspan></text>
+  <text id="ID0.7480554231442511" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(3.12998,0,0,3.12998,304.26,37.7601)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P1</tspan></text>
+  <text id="ID0.8800659612752497" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1,0,0,1,42,-2.85)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Click on a button to bind a new key to it!</tspan></text>
+</svg>

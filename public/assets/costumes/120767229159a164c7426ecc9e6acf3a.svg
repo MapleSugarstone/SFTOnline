@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="502.8076446827816" height="271.66952212418784" viewBox="-0.45301977676981053 -2.9888110546552475 502.8076446827816 271.66952212418784"><defs><style>@font-face {font-family: "Sans Serif";src: url("cbfont:a1724f07a3ac");}</style></defs>
+  
+  <path id="ID0.612161522731185" fill="#B2B2B2" stroke="#000000" stroke-width="5.006039458172189" d="M 2.05 30.9646 L 499.8516 30.9646 L 499.8516 266.1777 L 2.05 266.1777 L 2.05 30.9646 Z"/>
+  <path id="ID0.5619805799797177" fill="#9F9F9F" stroke="none" d="M 8 250 L 488 250 L 488 264 L 8 264 L 8 250 Z" stroke-width="1"/>
+  <path id="ID0.07600459782406688" fill="#C9C9C9" stroke="#000000" stroke-width="4" d="M 151 2 L 342 2 L 342 38 L 151 38 L 151 2 Z"/>
+  <path id="ID0.5619805799797177" fill="#C9C9C9" stroke="none" d="M 8 33.0071 L 488 33.0071 L 488 42.5071 L 8 42.5071 L 8 33.0071 Z" stroke-width="0.8545347122865935"/>
+  <text id="ID0.256509764585644" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.15344,0,0,1.15344,157.307,-1.96031)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Game Settings</tspan></text>
+  <text id="ID0.9489277917891741" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.41176,0,0,1.41176,48.8235,41.0147)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Life Stocks:</tspan></text>
+</svg>

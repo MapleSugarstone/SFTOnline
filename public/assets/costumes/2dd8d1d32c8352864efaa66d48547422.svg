@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="511.9547119140625" height="362" viewBox="-0.9547000005841255 0 511.9547119140625 362"><defs><style>@font-face {font-family: "Sans Serif";src: url("cbfont:a1724f07a3ac");}</style></defs>
+  
+  <path id="ID0.5209995079785585" fill="#5E5959" stroke="#666666" stroke-width="2" d="M 30 1 L 510 1 L 510 361 L 30 361 L 30 1 Z"/>
+  <text id="ID0.9422058877535164" fill="#FFFFFF" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1,0,0,1,359,323.65)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Press Space</tspan></text>
+  <path id="ID0.9393040714785457" fill="#282626" stroke="none" d="M 127.5203 313 C 162.6897 313 194.5584 314.793 217.6342 317.689 C 240.7112 320.586 254.9953 324.586 254.9953 329 C 254.9953 333.414 240.7112 337.414 217.6342 340.311 C 194.5584 343.207 162.6897 345 127.5203 345 C 92.3509 345 60.4822 343.207 37.4063 340.311 C 14.3293 337.414 0.0453 333.414 0.0453 329 C 0.0453 324.586 14.3293 320.586 37.4063 317.689 C 60.4822 314.793 92.3509 313 127.5203 313 Z" stroke-width="1.074028452503947"/>
+</svg>

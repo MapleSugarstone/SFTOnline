@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="529.5500400503921" height="344.6107089957046" viewBox="-0.4750079135322416 -1.07500781816481 529.5500400503921 344.6107089957046"><defs><style>@font-face {font-family: "Sans Serif";src: url("cbfont:a1724f07a3ac");}</style></defs>
+  
+  <path id="ID0.612161522731185" fill="#B2B2B2" stroke="#000000" stroke-width="6.15001563632962" d="M 2.6 31.0083 L 521.2281 31.0083 L 521.2281 340.4607 L 2.6 340.4607 L 2.6 31.0083 Z"/>
+  <path id="ID0.5033257948234677" fill="#FF6161" stroke="none" d="M 29 278.9667 L 525 278.9667 L 525 333.9667 L 29 333.9667 L 29 278.9667 Z" stroke-width="1.0851429705420716"/>
+  <path id="ID0.5619805799797177" fill="#D85252" stroke="none" d="M 30 328.9857 L 510 328.9857 L 510 337.9857 L 30 337.9857 L 30 328.9857 Z" stroke-width="0.8406144464540974"/>
+  <path id="ID0.07600459782406688" fill="#C9C9C9" stroke="#000000" stroke-width="5.4354133851821524" d="M 113.4667 2 L 426.9025 2 L 426.9025 38 L 113.4667 38 L 113.4667 2 Z"/>
+  <path id="ID0.5619805799797177" fill="#C9C9C9" stroke="none" d="M 30 33.0071 L 510 33.0071 L 510 42.5071 L 30 42.5071 L 30 33.0071 Z" stroke-width="0.8545347122865935"/>
+  <text id="ID0.256509764585644" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.906564,0,0,0.906564,119.813,3.33031)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Default Controls (click to close)</tspan></text>
+  <text id="ID0.8099589226767421" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.615601,0,0,0.615601,303.031,204.853)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Shield / Drop down</tspan></text>
+  <text id="ID0.7648190543986857" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.797227,0,0,0.797227,37.5945,284.708)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Have a different keyboard or No NumberPad?</tspan><tspan x="0" style="white-space: pre" dy="1.13em"> - Customize your controls in the Options menu!</tspan></text>
+  <path id="ID0.5619805799797177" fill="#FF8A8A" stroke="none" d="M 23 277.4357 L 526 277.4357 L 526 286.4357 L 23 286.4357 L 23 277.4357 Z" stroke-width="0.8693085189218099"/>
+  <text id="ID0.468631193973124" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(2.2305,0,0,2.2305,473.461,268.958)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">!</tspan></text>
+  <path id="ID0.02382847759872675" fill="#FFFFAA" stroke="#666666" stroke-width="2" d="M 287 209 L 299 209 L 299 221 L 287 221 L 287 209 Z"/>
+  <path id="ID0.02382847759872675" fill="#CCD8FF" stroke="#666666" stroke-width="2" d="M 130 247.5 L 142 247.5 L 142 259.5 L 130 259.5 L 130 247.5 Z"/>
+  <text id="ID0.8099589226767421" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.615601,0,0,0.615601,146.781,243.153)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Jump</tspan></text>
+  <path id="ID0.02382847759872675" fill="#D7B0FF" stroke="#666666" stroke-width="2" d="M 287 230 L 299 230 L 299 242 L 287 242 L 287 230 Z"/>
+  <text id="ID0.8099589226767421" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.615601,0,0,0.615601,303.281,225.903)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Use Combo Points</tspan></text>
+  <g id="ID0.02820516424253583">
+    <g id="ID0.1227974770590663">
+      <path id="ID0.1878264113329351" fill="#CCD8FF" stroke="#000000" stroke-width="3.720847964286804" d="M 120.5814 103.4825 L 158.4101 103.4825 L 158.4101 141.3111 L 120.5814 141.3111 L 120.5814 103.4825 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,126.181,101.129)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">W</tspan></text>
+    </g>
+    <g id="ID0.6609675921499729">
+      <path id="ID0.1878264113329351" fill="#FFFFAA" stroke="#000000" stroke-width="3.720847964286804" d="M 73.7814 103.7825 L 111.6101 103.7825 L 111.6101 141.6111 L 73.7814 141.6111 L 73.7814 103.7825 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,81.2306,100.829)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Q</tspan></text>
+    </g>
+    <g id="ID0.026442821137607098">
+      <path id="ID0.1878264113329351" fill="#D7B0FF" stroke="#000000" stroke-width="3.720847964286804" d="M 166.7814 103.7825 L 204.6101 103.7825 L 204.6101 141.6111 L 166.7814 141.6111 L 166.7814 103.7825 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,175.481,101.429)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">E</tspan></text>
+    </g>
+    <g id="ID0.9058553795330226">
+      <path id="ID0.1878264113329351" fill="#97FF9E" stroke="#000000" stroke-width="3.720847964286804" d="M 172.9814 149.6325 L 210.8101 149.6325 L 210.8101 187.4611 L 172.9814 187.4611 L 172.9814 149.6325 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,181.681,147.329)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">D</tspan></text>
+    </g>
+    <g id="ID0.09856963716447353">
+      <path id="ID0.1878264113329351" fill="#FFA2A2" stroke="#000000" stroke-width="3.720847964286804" d="M 126.7814 149.2825 L 164.6101 149.2825 L 164.6101 187.1111 L 126.7814 187.1111 L 126.7814 149.2825 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,136.731,147.029)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">S</tspan></text>
+    </g>
+    <g id="ID0.37937574414536357">
+      <path id="ID0.1878264113329351" fill="#97FF9E" stroke="#000000" stroke-width="3.720847964286804" d="M 80.5814 149.6325 L 118.4101 149.6325 L 118.4101 187.4611 L 80.5814 187.4611 L 80.5814 149.6325 Z"/>
+      <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,89.2806,147.329)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">A</tspan></text>
+    </g>
+  </g>
+  <text id="ID0.5285974950529635" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(2.03931,0,0,2.03931,40.0786,38.0821)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P1:</tspan></text>
+  <text id="ID0.5285974950529635" fill="#B70101" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(2.03931,0,0,2.03931,37.0786,35.5321)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P1:</tspan></text>
+  <g id="ID0.05523391021415591">
+    <text id="ID0.5285974950529635" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(2.03931,0,0,2.03931,281.079,37.2821)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P2:</tspan></text>
+    <text id="ID0.5285974950529635" fill="#014FF9" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(2.03931,0,0,2.03931,278.079,35.0321)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">P2:</tspan></text>
+  </g>
+  <path id="ID0.1878264113329351" fill="#CCD8FF" stroke="#000000" stroke-width="3.720847964286804" d="M 358.7314 104.8825 L 396.5601 104.8825 L 396.5601 142.7111 L 358.7314 142.7111 L 358.7314 104.8825 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,369.381,102.429)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">8</tspan></text>
+  <path id="ID0.1878264113329351" fill="#FFFFAA" stroke="#000000" stroke-width="3.720847964286804" d="M 311.9814 105.1325 L 349.8101 105.1325 L 349.8101 142.9611 L 311.9814 142.9611 L 311.9814 105.1325 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,323.431,102.129)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">7</tspan></text>
+  <path id="ID0.1878264113329351" fill="#D7B0FF" stroke="#000000" stroke-width="3.720847964286804" d="M 404.9814 105.1325 L 442.8101 105.1325 L 442.8101 142.9611 L 404.9814 142.9611 L 404.9814 105.1325 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,416.681,102.779)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">9</tspan></text>
+  <path id="ID0.1878264113329351" fill="#97FF9E" stroke="#000000" stroke-width="3.720847964286804" d="M 411.1814 150.9825 L 449.0101 150.9825 L 449.0101 188.8111 L 411.1814 188.8111 L 411.1814 150.9825 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,421.881,148.679)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">6</tspan></text>
+  <path id="ID0.1878264113329351" fill="#FFA2A2" stroke="#000000" stroke-width="3.720847964286804" d="M 365.9814 150.6325 L 403.8101 150.6325 L 403.8101 188.4611 L 365.9814 188.4611 L 365.9814 150.6325 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,375.931,148.379)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">5</tspan></text>
+  <path id="ID0.1878264113329351" fill="#97FF9E" stroke="#000000" stroke-width="3.720847964286804" d="M 318.7814 150.9825 L 356.6101 150.9825 L 356.6101 188.8111 L 318.7814 188.8111 L 318.7814 150.9825 Z"/>
+  <text id="ID0.19252798752859235" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(1.24028,0,0,1.24028,329.481,148.679)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">4</tspan></text>
+  <path id="ID0.30799155961722136" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" d="M 30 277 L 510 277"/>
+  <text id="ID0.8099589226767421" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.615601,0,0,0.615601,146.981,203.953)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Run left / right</tspan></text>
+  <path id="ID0.02382847759872675" fill="#97FF9E" stroke="#666666" stroke-width="2" d="M 130 208 L 142 208 L 142 220 L 130 220 L 130 208 Z"/>
+  <path id="ID0.02382847759872675" fill="#FFA2A2" stroke="#666666" stroke-width="2" d="M 130 227.5 L 142 227.5 L 142 239.5 L 130 239.5 L 130 227.5 Z"/>
+  <text id="ID0.8099589226767421" fill="#000000" text-anchor="start" font-family="Sans Serif" font-size="22" transform="matrix(0.615601,0,0,0.615601,146.981,223.053)" stroke-width="1" alignment-baseline="text-before-edge" xml:space="preserve"><tspan x="0" style="white-space: pre" dy="1.13em">Attack</tspan></text>
+  <path id="ID0.2751959334127605" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" d="M 257 57 L 257 195"/>
+</svg>

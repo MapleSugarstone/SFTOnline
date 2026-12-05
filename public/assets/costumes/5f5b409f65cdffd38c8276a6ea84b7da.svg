@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="485.46622656981384" height="391.6655368725482" viewBox="-1.2331132849069186 -1.2331132849069186 485.46622656981384 391.6655368725482">
+  <defs>
+    <radialGradient id="grad_1" cx="0.4979" cy="0.8527" r="1.1085099999999999">
+      <stop offset="0" stop-color="#D4D4D4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#B2B2B2" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  
+  <path id="ID0.5948940548114479" fill="url(#grad_1)" stroke="none" d="M 0 0 L 480 0 L 480 360 L 0 360 L 0 0 Z" stroke-width="1"/>
+  <path id="ID0.9205886474810541" fill="#B2B2B2" stroke="none" d="M 0 229 L 40 229 L 40 360 L 0 360 L 0 229 Z" stroke-width="1"/>
+  <path id="ID0.9205886474810541" fill="#B2B2B2" stroke="none" d="M 213 192.0901 L 269 192.0901 L 269 361.0401 L 213 361.0401 L 213 192.0901 Z" stroke-width="1.345977761141755"/>
+  <path id="ID0.9205886474810541" fill="#B2B2B2" stroke="none" d="M 350 251.2493 L 483 251.2493 L 483 389.1993 L 350 389.1993 L 350 251.2493 Z" stroke-width="2.4662265698138373"/>
+  <path id="ID0.9205886474810541" fill="#B2B2B2" stroke="none" d="M 62.4 288.0137 L 175.4 288.0137 L 175.4 365.9637 L 62.4 365.9637 L 62.4 288.0137 Z" stroke-width="2.0414083006363533"/>
+</svg>

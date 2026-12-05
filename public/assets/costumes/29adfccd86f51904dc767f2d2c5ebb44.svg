@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="607.34521484375" height="498.0205993652344" viewBox="-106.5 -130.52059936523438 607.34521484375 498.0205993652344">
+  <defs>
+    <linearGradient id="grad_1" y2="1" x2="0">
+      <stop offset="0" stop-color="#90B4F0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_2" y2="1" x2="0">
+      <stop offset="0" stop-color="#90B4F0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_3" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_4" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_5" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_6" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_7" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_8" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="grad_9" y2="1" x2="0">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient>
+  <linearGradient id="grad_3-.8252788186073303,0,0,0.8252788186073303,-7.4,-61.95" y2="89.076" x2="33.0387" x1="33.0387" y1="-123.0206" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient><linearGradient id="grad_4-,0,0,1,-157,-179" y2="127" x2="-99" x1="-99" y1="-96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient><linearGradient id="grad_5-.894957959651947,0,0,0.894957959651947,-140.35,-158.65" y2="115.2071" x2="-88.4424" x1="-88.4424" y1="-84.3685" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient><linearGradient id="grad_6-.7936975359916687,0,0,0.7936975359916687,-122.2,-139" y2="103.8714" x2="-76.1655" x1="-76.1655" y1="-73.1231" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient><linearGradient id="grad_7-.7103259563446045,0,0,0.7103259563446045,-109,-122.85" y2="94.5097" x2="-67.8011" x1="-67.8011" y1="-63.8929" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient><linearGradient id="grad_8-.6133829355239868,0,0,0.6133829355239868,305.65,-37.75" y2="74.4991" x2="335.7058" x1="335.7058" y1="-83.1403" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#657FA9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#657EA8" stop-opacity="1"/>
+    </linearGradient></defs>
+  
+  <path id="ID0.6417786381207407" fill="url(#grad_1)" stroke="url(#grad_2)" stroke-width="15" d="M 0 0 L 480 0 L 480 360 L 0 360 L 0 0 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  <path id="ID0.1844551577232778" fill="none" stroke="url(#grad_3-.8252788186073303,0,0,0.8252788186073303,-7.4,-61.95)" stroke-width="9.903345823287964" d="M 139.087 -123.0206 C 168.3448 -123.0206 194.8569 -111.1374 214.0545 -91.9398 C 233.2521 -72.7422 245.1353 -46.2301 245.1353 -16.9723 C 245.1353 12.2855 233.2521 38.7976 214.0545 57.9952 C 194.8569 77.1928 168.3448 89.076 139.087 89.076 C 109.8292 89.076 83.3171 77.1928 64.1195 57.9952 C 44.9219 38.7976 33.0387 12.2855 33.0387 -16.9723 C 33.0387 -46.2301 44.9219 -72.7422 64.1195 -91.9398 C 83.3171 -111.1374 109.8292 -123.0206 139.087 -123.0206 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  <path id="ID0.15082711027935147" fill="none" stroke="url(#grad_4-,0,0,1,-157,-179)" stroke-width="15" stroke-linecap="round" d="M 12.5 -96 C 43.262 -96 71.137 -83.506 91.321 -63.321 C 111.506 -43.137 124 -15.262 124 15.5 C 124 46.262 111.506 74.137 91.321 94.321 C 71.137 114.506 43.262 127 12.5 127 C -18.262 127 -46.137 114.506 -66.321 94.321 C -86.506 74.137 -99 46.262 -99 15.5 C -99 -15.262 -86.506 -43.137 -66.321 -63.321 C -46.137 -83.506 -18.262 -96 12.5 -96 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  <path id="ID0.15082711027935147" fill="none" stroke="url(#grad_5-.894957959651947,0,0,0.894957959651947,-140.35,-158.65)" stroke-width="13.424369394779205" stroke-linecap="round" d="M 11.3454 -84.3685 C 38.8761 -84.3685 63.823 -73.1869 81.8869 -55.1222 C 99.9516 -37.0583 111.1332 -12.1114 111.1332 15.4193 C 111.1332 42.95 99.9516 67.897 81.8869 85.9608 C 63.823 104.0255 38.8761 115.2071 11.3454 115.2071 C -16.1853 115.2071 -41.1323 104.0255 -59.1961 85.9608 C -77.2608 67.897 -88.4424 42.95 -88.4424 15.4193 C -88.4424 -12.1114 -77.2608 -37.0583 -59.1961 -55.1222 C -41.1323 -73.1869 -16.1853 -84.3685 11.3454 -84.3685 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  <g id="ID0.04892043070867658">
+    <path id="ID0.15082711027935147" fill="none" stroke="url(#grad_6-.7936975359916687,0,0,0.7936975359916687,-122.2,-139)" stroke-width="11.90546303987503" stroke-linecap="round" d="M 12.3317 -73.1231 C 36.7475 -73.1231 58.8718 -63.2066 74.8918 -47.1859 C 90.9126 -31.1659 100.829 -9.0416 100.829 15.3742 C 100.829 39.7899 90.9126 61.9142 74.8918 77.9342 C 58.8718 93.955 36.7475 103.8714 12.3317 103.8714 C -12.084 103.8714 -34.2083 93.955 -50.2283 77.9342 C -66.2491 61.9142 -76.1655 39.7899 -76.1655 15.3742 C -76.1655 -9.0416 -66.2491 -31.1659 -50.2283 -47.1859 C -34.2083 -63.2066 -12.084 -73.1231 12.3317 -73.1231 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+    <path id="ID0.15082711027935147" fill="none" stroke="url(#grad_7-.7103259563446045,0,0,0.7103259563446045,-109,-122.85)" stroke-width="10.654889345169067" stroke-linecap="round" d="M 11.4002 -63.8929 C 33.2513 -63.8929 53.0516 -55.0181 67.3889 -40.6802 C 81.7268 -26.343 90.6016 -6.5426 90.6016 15.3084 C 90.6016 37.1594 81.7268 56.9598 67.3889 71.297 C 53.0516 85.6349 33.2513 94.5097 11.4002 94.5097 C -10.4508 94.5097 -30.2511 85.6349 -44.5884 71.297 C -58.9263 56.9598 -67.8011 37.1594 -67.8011 15.3084 C -67.8011 -6.5426 -58.9263 -26.343 -44.5884 -40.6802 C -30.2511 -55.0181 -10.4508 -63.8929 11.4002 -63.8929 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  </g>
+  <path id="ID0.1844551577232778" fill="none" stroke="url(#grad_8-.6133829355239868,0,0,0.6133829355239868,305.65,-37.75)" stroke-width="7.360595226287842" d="M 414.5255 -83.1403 C 436.2711 -83.1403 455.976 -74.3082 470.2446 -60.0397 C 484.5131 -45.7712 493.3452 -26.0663 493.3452 -4.3206 C 493.3452 17.425 484.5131 37.1299 470.2446 51.3985 C 455.976 65.667 436.2711 74.4991 414.5255 74.4991 C 392.7798 74.4991 373.0749 65.667 358.8064 51.3985 C 344.5379 37.1299 335.7058 17.425 335.7058 -4.3206 C 335.7058 -26.0663 344.5379 -45.7712 358.8064 -60.0397 C 373.0749 -74.3082 392.7798 -83.1403 414.5255 -83.1403 Z" style="stroke-linejoin: round; stroke-linecap: round;"/>
+  <path id="ID0.22382131731137633" fill="none" stroke="url(#grad_9)" stroke-width="12" stroke-linecap="round" d="M 327 -5 L 327 106" style="stroke-linejoin: round; stroke-linecap: round;"/>
+</svg>

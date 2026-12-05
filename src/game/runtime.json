@@ -1,0 +1,6 @@
+{
+  "runtime": "vanilla",
+  "stageWidth": 480,
+  "stageHeight": 360,
+  "framerate": 30
+}
