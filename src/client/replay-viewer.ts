@@ -1,6 +1,7 @@
 // Plays a saved replay in place of the start screen: the match from its saved start state with its
 // recorded inputs, with buttons to pause, step, change the speed, seek and exit.
 // Seeking back loads the nearest state kept on the way (one every 2 seconds) and plays forward from it.
+import { STAGE_H, STAGE_W } from '../engine/defs.ts';
 import { loadSnapshot, saveSnapshot, type Snapshot } from '../engine/snapshot.ts';
 import { snapshotHash } from '../net/rollback.ts';
 import { startFixedLoop, type Game } from './game.ts';
@@ -22,11 +23,15 @@ export interface ReplayViewerOptions {
   video?: VideoOptions;
 }
 
-/** Video sizes keep the game's 16:9 shape. */
+/** A video size with the stage's shape at this height. Video encoders need an even width. */
+function videoSize(height: number): { width: number; height: number } {
+  return { width: 2 * Math.round((height * STAGE_W) / STAGE_H / 2), height };
+}
+
 export const VIDEO_QUALITIES = {
-  '480p': { width: 854, height: 480, bitrate: 2_500_000 },
-  '720p': { width: 1280, height: 720, bitrate: 5_000_000 },
-  '1080p': { width: 1920, height: 1080, bitrate: 10_000_000 },
+  '480p': { ...videoSize(480), bitrate: 2_500_000 },
+  '720p': { ...videoSize(720), bitrate: 5_000_000 },
+  '1080p': { ...videoSize(1080), bitrate: 10_000_000 },
 } as const;
 export type VideoQuality = keyof typeof VIDEO_QUALITIES;
 
