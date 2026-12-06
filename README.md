@@ -84,6 +84,7 @@ Deploy the room server again whenever `src/net/protocol.ts` or `server/` changes
 | `bash tools/record-suite.sh` | Records the parity scenarios again by driving the port through the menus. |
 | `npx tsx tools/drive.ts "<tokens>" <name>` | Plays the port with a token script and saves the input as a scenario. The tokens are listed at the top of the file. |
 | `npx tsx tools/perf.ts <scenario>` | Reports milliseconds per frame, overall and during fights. |
+| `npx tsx tools/video-check.ts [folder] [seconds]` | Records a sample video in each format the replay recorder uses and prints what `ffprobe` reads before and after `src/client/video-fix.ts` rewrites it. Needs `ffmpeg` on the path. |
 
 ## How the port works
 
